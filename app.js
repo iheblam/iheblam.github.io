@@ -4,7 +4,7 @@
    training · knowledge graph · KNN cluster · reveal/counters
    ───────────────────────────────────────────────────────── */
 const french = {
-skip:'Aller au contenu',navAbout:'À propos',navProjects:'Projets',navJourney:'Parcours',navContact:'Contact',availability:'Disponible pour un stage PFE · Janvier 2027',hello:'Bonjour, moi c’est Iheb Lamouchi.',explore:'Découvrir mes projets',cv:'Télécharger le CV ↓',location:'Basé en Tunisie',aboutKicker:'01 — Quelques mots sur moi',aboutTitle:'L’esprit d’un ingénieur.<br>L’envie de construire.',aboutCopy:'Je suis étudiant en troisième année du cycle ingénieur en Data Science et IA à TEK-UP. J’aime relier les données brutes, les modèles fiables et les interfaces agréables à utiliser.',aboutMore:'D’un assistant juridique hors ligne pour une banque à des outils d’apprentissage adaptatif, je développe toute la chaîne : recherche, évaluation, API et expérience utilisateur. Je recherche un stage PFE en IA, data ou développement full-stack à partir de janvier 2027.',note1:'↗ Une IA concrète et évaluée',note2:'↗ Du début à la livraison',note3:'↗ Arabe · Français · Anglais',projectKicker:'02 — Projets sélectionnés',projectTitle:'Des expérimentations<br>ancrées dans le réel.',bankLabel:'BNA · Projet de stage',retrieval:'taux de réussite de la recherche',legalTitle:'Une IA qui cite ses sources.',legalCopy:'Un assistant juridique RAG hors ligne couvrant environ 1 700 articles de quatre codes juridiques tunisiens. La recherche hybride et la vérification des citations permettent des réponses étayées au sein d’une plateforme de gestion des affaires.',legalNote:'84 % de précision de bout en bout sur un jeu de référence de 50 questions créé par mes soins. Source : CV.',learningLabel:'Apprentissage adaptatif · IA',learningTitle:'Un espace de révision qui s’adapte.',learningCopy:'Les PDF de cours deviennent des fiches, des résumés et des banques de questions personnalisées. L’OCR, la recherche vectorielle et une correction en deux étapes aident à retravailler les notions difficiles.',learningNote:'Une hausse de 18 % des scores moyens à la nouvelle tentative, selon mon CV.',phones:'téléphones réunis',recommendLabel:'Recommandation · ML',recommendCopy:'Une manière plus intelligente de choisir un téléphone en Tunisie. J’ai unifié les données de cinq plateformes, comparé KNN, Random Forest et XGBoost, puis livré une application avec déploiement automatisé et collecte hebdomadaire.',demoKicker:'03 — Les projets en mouvement',demoTitle:'Moins de discours.<br>Plus de démonstrations.',demoCopy:'Un espace dédié aux présentations de projets, aux démos et aux détails de leur réalisation.',toolKicker:'04 — Ma boîte à outils',toolTitle:'Les bons outils.<br>Une approche réfléchie.',journeyKicker:'05 — Mon parcours',journeyTitle:'Toujours apprendre.<br>Toujours construire.',degree:'Cycle ingénieur · Data Science et IA',expected:'(prévu)',licence:'Licence en informatique',role1:'Stagiaire en ingénierie logicielle',exp1:'Développement d’un assistant juridique IA hors ligne et d’une plateforme de gestion des affaires avec contrôle d’accès, circuits de validation et traçabilité.',role2:'Stagiaire en développement web et DevOps',exp2:'Développement d’une application de gestion de projets Angular / Django et automatisation des livraisons avec Jenkins, Docker et les contrôles qualité SonarQube.',role3:'Stagiaire en développement MEAN Stack',exp3:'Réalisation d’une plateforme e-sport avec routes sécurisées, profils d’équipes et scores de matchs en direct.',contactKicker:'06 — Prenons contact',contactTitle:'Un beau défi à relever ?<br><em>Construisons ensemble.</em>',contactCopy:'À la recherche d’un stage PFE à partir de janvier 2027.<br>Échangeons autour de l’IA, de la data et de logiciels utiles.',footer:'Créé avec curiosité. Basé en Tunisie.',top:'Retour en haut ↑',
+skip:'Aller au contenu',navAbout:'À propos',navProjects:'Projets',navJourney:'Parcours',navContact:'Contact',availability:'Disponible pour un stage PFE · Février 2027',hello:'Bonjour, moi c’est Iheb Lamouchi.',explore:'Découvrir mes projets',cv:'Télécharger le CV ↓',location:'Basé en Tunisie',aboutKicker:'01 — Quelques mots sur moi',aboutTitle:'L’esprit d’un ingénieur.<br>L’envie de construire.',aboutCopy:'Je suis étudiant en troisième année du cycle ingénieur en Data Science et IA à TEK-UP. J’aime relier les données brutes, les modèles fiables et les interfaces agréables à utiliser.',aboutMore:'D’un assistant juridique hors ligne pour une banque à des outils d’apprentissage adaptatif, je développe toute la chaîne : recherche, évaluation, API et expérience utilisateur. Je recherche un stage PFE en IA, data ou développement full-stack à partir de février 2027.',note1:'↗ Une IA concrète et évaluée',note2:'↗ Du début à la livraison',note3:'↗ Arabe · Français · Anglais',projectKicker:'02 — Projets sélectionnés',projectTitle:'Des expérimentations<br>ancrées dans le réel.',bankLabel:'BNA · Projet de stage',retrieval:'taux de réussite de la recherche',legalTitle:'Une IA qui cite ses sources.',legalCopy:'Un assistant juridique RAG hors ligne couvrant environ 1 700 articles de quatre codes juridiques tunisiens. La recherche hybride et la vérification des citations permettent des réponses étayées au sein d’une plateforme de gestion des affaires.',legalNote:'84 % de précision de bout en bout sur un jeu de référence de 50 questions créé par mes soins. Source : CV.',learningLabel:'Apprentissage adaptatif · IA',learningTitle:'Un espace de révision qui s’adapte.',learningCopy:'Les PDF de cours deviennent des fiches, des résumés et des banques de questions personnalisées. L’OCR, la recherche vectorielle et une correction en deux étapes aident à retravailler les notions difficiles.',learningNote:'Une hausse de 18 % des scores moyens à la nouvelle tentative, selon mon CV.',phones:'téléphones réunis',recommendLabel:'Recommandation · ML',recommendCopy:'Une manière plus intelligente de choisir un téléphone en Tunisie. J’ai unifié les données de cinq plateformes, comparé KNN, Random Forest et XGBoost, puis livré une application avec déploiement automatisé et collecte hebdomadaire.',demoKicker:'03 — Les projets en mouvement',demoTitle:'Moins de discours.<br>Plus de démonstrations.',demoCopy:'Un espace dédié aux présentations de projets, aux démos et aux détails de leur réalisation.',toolKicker:'04 — Ma boîte à outils',toolTitle:'Les bons outils.<br>Une approche réfléchie.',journeyKicker:'05 — Mon parcours',journeyTitle:'Toujours apprendre.<br>Toujours construire.',degree:'Cycle ingénieur · Data Science et IA',expected:'(prévu)',licence:'Licence en informatique',role1:'Stagiaire en ingénierie logicielle',exp1:'Développement d’un assistant juridique IA hors ligne et d’une plateforme de gestion des affaires avec contrôle d’accès, circuits de validation et traçabilité.',role2:'Stagiaire en développement web et DevOps',exp2:'Développement d’une application de gestion de projets Angular / Django et automatisation des livraisons avec Jenkins, Docker et les contrôles qualité SonarQube.',role3:'Stagiaire en développement MEAN Stack',exp3:'Réalisation d’une plateforme e-sport avec routes sécurisées, profils d’équipes et scores de matchs en direct.',contactKicker:'06 — Prenons contact',contactTitle:'Un beau défi à relever ?<br><em>Construisons ensemble.</em>',contactCopy:'À la recherche d’un stage PFE à partir de février 2027.<br>Échangeons autour de l’IA, de la data et de logiciels utiles.',footer:'Créé avec curiosité. Basé en Tunisie.',top:'Retour en haut ↑',
 viewCredential:'Voir la certification',certTitle:'Certifications et qualifications',certPython:'Certification Associate en programmation Python',certEnglish:'Certification en langue anglaise',plateLabel:'Vision par ordinateur · Projet collaboratif',plateTitle:'Reconnaissance de plaques et estimation de la vitesse',plateCopy:'Un pipeline de vision par ordinateur qui détecte, lit et suit les plaques latines et arabes sur images, vidéos et flux en direct. La détection par tuiles repère les plaques éloignées et le vote multi-images stabilise les lectures OCR. La calibration de la caméra et l’homographie du plan routier permettent d’estimer la vitesse, avec export de médias annotés et de rapports Excel, CSV et JSON.',plateDetection:'mAP@50 de détection · 444 images',plateAccuracy:'Reconnaissance exacte · Échantillon de 150 images',plateNote:'Benchmark OpenALPR. Réalisé avec Yassine Nemri. Présentation publique ; code source privé.',plateShowcase:'Explorer la présentation',plateDemoTitle:'Reconnaissance de plaques',plateVideoCopy:'Découvrez la lecture multilingue des plaques, le suivi des véhicules et l’estimation de la vitesse.',
 learnovaVideoCopy:'Découvrez l’expérience d’apprentissage adaptatif propulsée par l’IA.',watchDemo:'Voir la démo',videoCopy:'Découvrez le système de recommandation de téléphones en action.',downloadDemo:'Télécharger la vidéo ↓',
 headline:'Rendre la data utile.<br>Créer des <em>expériences intelligentes.</em>',
@@ -12,6 +12,20 @@ intro:'Moi, c’est Iheb, étudiant ingénieur en Data Science et IA. Je transfo
 heroRole:'ÉTUDIANT INGÉNIEUR EN DATA SCIENCE ET IA',portraitRole:'Ingénierie Data Science et IA',githubKicker:'À découvrir sur mon GitHub',githubTitle:'Au-delà du CV.<br>D’autres réalisations.',publicRepos:'Dépôts publics',techcareLabel:'Assistance IA · Full-stack',techcareCopy:'Une plateforme de réparation informatique réunissant diagnostic assisté par IA, bibliothèque de problèmes consultable et tickets de support. Des espaces client, technicien et administrateur permettent de gérer les affectations, les mises à jour et les pièces jointes.',homedocLabel:'IA et santé · Application web',homedocCopy:'Un projet d’aide au diagnostic médical avec saisie de symptômes, prédictions de maladies par IA et validation ou correction des résultats par des médecins. Le backend gère aussi l’historique, les notifications et les statistiques administratives.',doctorValidation:'Validation médicale',viewRepo:'Explorer le dépôt',
 navSkills:'Compétences',statInternships:'stages',statProjects:'projets réalisés',statCerts:'certifications',statLanguages:'langues',graphHint:'graphe_de_connaissances · déplacez un nœud, survolez pour suivre les liens'
 };
+
+Object.assign(french, {
+malLabel:'Deep learning · MLOps · Projet en équipe',malTitle:'MalVision : des familles de malwares lues comme des images.',
+malCopy:'Une application web qui lit n’importe quel fichier Windows octet par octet, sans jamais l’exécuter, le transforme en image et indique à laquelle des 24 familles de malwares il appartient, ou signale une famille inconnue. Un ResNet-18 nomme la famille, un VAE repère les familles jamais vues à l’entraînement et un GAN conditionnel génère des échantillons pour les familles rares. Grad-CAM montre quelle partie du fichier a guidé chaque décision.',
+malF1:'Macro-F1 · variantes jamais vues à l’entraînement',malAcc:'Exactitude · 1 223 images de test',malAuroc:'AUROC · détection des familles inconnues',malSpeed:'Par prédiction sur CPU (ONNX)',
+malNote:'Toutes les expériences et versions de modèles suivies sous MLflow, données versionnées avec DVC sur DagsHub, déploiement avec Docker Compose et une CI GitHub Actions. Réalisé avec Yassine Nemri.',
+coachLabel:'Deep learning · Big data · Projet en équipe',coachTitle:'AI Workout Coach : il vous dit quand vous arrêter.',
+coachCopy:'La plupart des applications de sport disent ce que vous avez fait ; celle-ci vous dit quand vous arrêter. On filme sa série avec un téléphone : elle reconnaît l’exercice à partir du squelette, compte les répétitions, vérifie la posture et indique « Continue », « Ralentis » ou « Stop » quand les répétitions deviennent plus lentes que les premières. Le squelette et la fréquence cardiaque de la montre circulent en direct via Kafka, de l’iPhone à l’ordinateur de la salle.',
+coachF1:'Macro-F1 · 10 exercices, personnes jamais vues',coachReps:'Erreur moyenne de comptage par série',coachStop:'Séries fatiguées stoppées · aucune fausse alerte',coachKafka:'Kafka de bout en bout · 1,46 M de lignes synchronisées avec Spark',
+coachNote:'Transformer sur des séquences de squelette, correcteur de posture par vote (forêt aléatoire, boosting et CNN temporel). Réalisé avec Yassine Nemri.',
+coachVideoCopy:'Étape 1 : le modèle 1 lit le squelette pour reconnaître l’exercice et compter les répétitions en direct. Étape 2 : le modèle 3 indique à quatre personnes quand ralentir ou s’arrêter.',
+bac:'Baccalauréat',bacField:'Sciences de l’informatique',
+malVideoCopy:'De l’idée (les octets d’un fichier vus comme une image) au nettoyage des données, aux trois modèles, à leurs résultats et à l’application web.'
+});
 
 const root = document.documentElement;
 const $ = (s, el = document) => el.querySelector(s);
@@ -43,7 +57,7 @@ function setLanguage(value) {
   const dict = language === 'fr' ? french : english;
   i18nEls.forEach(el => { el.innerHTML = dict[el.dataset.i18n] ?? english[el.dataset.i18n]; });
   $$('a[data-i18n="cv"]').forEach(link => {
-    link.href = language === 'fr' ? 'assets/Iheb-Lamouchi-CV-FR.pdf?v=20261026' : 'assets/Iheb-Lamouchi-CV.pdf?v=20261026';
+    link.href = language === 'fr' ? 'assets/Iheb-Lamouchi-CV-FR.pdf?v=20261221' : 'assets/Iheb-Lamouchi-CV.pdf?v=20261221';
     link.download = 'cv_iheblamouchi.pdf';
   });
   $('nav').setAttribute('aria-label', language === 'fr' ? 'Navigation principale' : 'Main navigation');
@@ -263,18 +277,20 @@ const kg = { el: $('#graph-canvas'), nodes: [], links: [], packets: [], hover: n
 const groupColor = g => ({ ai: pal.accent, llm: pal.violet, web: '110,168,255', ops: '148,163,184', core: pal.accent, proj: pal.dark ? '232,238,255' : '11,20,48' }[g]);
 function buildGraph() {
   const N = (id, g, kind = 'leaf') => ({ id, g, kind });
-  const hubs = [N('AI / ML', 'ai', 'hub'), N('LLM & RAG', 'llm', 'hub'), N('Full-stack', 'web', 'hub'), N('DevOps', 'ops', 'hub')];
+  const hubs = [N('AI / ML', 'ai', 'hub'), N('LLM & RAG', 'llm', 'hub'), N('Full-stack', 'web', 'hub'), N('Data & DevOps', 'ops', 'hub')];
   const leaves = {
-    'AI / ML': ['Python', 'Scikit-learn', 'TensorFlow', 'Pandas', 'NumPy', 'OpenCV', 'YOLO11', 'MLflow'],
+    'AI / ML': ['Python', 'PyTorch', 'Scikit-learn', 'TensorFlow', 'Pandas', 'OpenCV', 'YOLO11', 'MediaPipe', 'MLflow'],
     'LLM & RAG': ['Ollama', 'RAG', 'FAISS', 'pgvector', 'Sentence-T.', 'Cross-encoder'],
     'Full-stack': ['FastAPI', 'Spring Boot', 'Django', 'Angular', 'React', 'Next.js', 'TypeScript', 'SQL'],
-    'DevOps': ['Docker', 'Jenkins', 'GH Actions', 'GitLab CI', 'SonarQube', 'Git']
+    'Data & DevOps': ['Kafka', 'Spark', 'DVC', 'Docker', 'Jenkins', 'GH Actions', 'SonarQube', 'Git']
   };
   const projects = {
     'Legal RAG': ['RAG', 'Ollama', 'Cross-encoder', 'FastAPI', 'Spring Boot', 'Angular'],
     'Plate CV': ['YOLO11', 'OpenCV', 'Python'],
     'Learnova': ['Next.js', 'FastAPI', 'pgvector'],
-    'TuniTech': ['Scikit-learn', 'MLflow', 'React', 'Docker']
+    'TuniTech': ['Scikit-learn', 'MLflow', 'React', 'Docker'],
+    'MalVision': ['PyTorch', 'FastAPI', 'React', 'MLflow', 'DVC', 'Docker'],
+    'AI Coach': ['PyTorch', 'MediaPipe', 'Kafka', 'Spark']
   };
   const nodes = [N('Iheb', 'core', 'core'), ...hubs];
   const links = hubs.map(h => ['Iheb', h.id]);
@@ -428,8 +444,28 @@ function drawCluster(dt) {
   ctx.fillText('k=5 · you', qx + 13, qy + 4);
 }
 
+/* ═══ 4b. MalVision: a file's bytes drawn as a grayscale image ═══ */
+function drawMalwareImage() {
+  const c = $('.mw-canvas'); if (!c) return;
+  const r = c.getBoundingClientRect(); if (!r.width) return;
+  const W = 48, H = Math.max(40, Math.round(W * r.height / r.width));
+  c.width = W; c.height = H;
+  const ctx = c.getContext('2d'), img = ctx.createImageData(W, H);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const f = y / H; let v;
+    if (f < 0.12) v = rnd() < 0.85 ? 10 : 200 * rnd();                  // header: mostly zero bytes
+    else if (f < 0.18) v = 30;                                            // padding band
+    else if (f < 0.62) v = 60 + 195 * rnd();                              // code section: high entropy
+    else if (f < 0.66) v = 245;                                           // separator
+    else v = (x % 6 < 3 ? 120 : 40) + 60 * rnd();                         // data section: stripes
+    const i = (y * W + x) * 4; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+}
+
 /* ═══ 5. Typing REPL + data stream ticker ═══ */
-const phrases = ['iheb.fit(raw_data)', 'pipeline.run(retrieve=True, verify=True)', 'model.evaluate()  # → 0.956 hit rate', 'yolo.track(stream, ocr="arabic+latin")', 'iheb.status  # "open_to_internship"'];
+const phrases = ['iheb.fit(raw_data)', 'pipeline.run(retrieve=True, verify=True)', 'model.evaluate()  # → 0.956 hit rate', 'yolo.track(stream, ocr="arabic+latin")', 'coach.check(rep)  # → "Slow down"', 'resnet18(bytes_to_image(file))', 'iheb.status  # "open_to_internship"'];
 const typed = $('#typed');
 let typeTimer;
 function runTyping() {
@@ -448,7 +484,7 @@ function runTyping() {
   const items = [
     '<b>INGEST</b> 1,236 phones · 5 sources', '{"model":"rag","hit_rate":<b>0.956</b>}', '<s>EMBED</s> 1,700 legal articles', '<b>TRAIN</b> knn · rf · xgboost',
     'mAP@50 = <b>0.836</b>', '<s>TRACK</s> vehicles · speed km/h', '<b>EVAL</b> 50-question benchmark → 84%', 'docker build · jenkins ✓',
-    '<s>RERANK</s> cross-encoder', '<b>SERVE</b> fastapi · spring boot', 'mlflow.log_metric("acc")', '<s>OCR</s> arabic + latin'
+    '<s>RERANK</s> cross-encoder', '<b>SERVE</b> fastapi · spring boot', 'mlflow.log_metric("acc")', '<s>OCR</s> arabic + latin', 'malware → image · resnet-18 F1 <b>0.978</b>', '<s>VAE</s> unknown family · AUROC 0.94', '<b>STREAM</b> kafka pose + heart rate · 75 ms', 'coach.say(<s>"Stop"</s>)'
   ];
   const html = items.map(x => `<span>${x}</span>`).join('');
   $('#stream-track').innerHTML = html + html;
@@ -487,6 +523,93 @@ const navObserver = new IntersectionObserver(entries => entries.forEach(e => {
 }), { rootMargin: '-45% 0px -50% 0px' });
 ['about', 'projects', 'skills', 'journey', 'contact'].forEach(id => { const s = document.getElementById(id); if (s) navObserver.observe(s); });
 
+/* ═══ 7. Project carousel ═══ */
+(function projectCarousel() {
+  const car = $('#project-carousel'); if (!car) return;
+  const viewport = $('.carousel-viewport', car), track = $('.carousel-track', car), tabsEl = $('.carousel-tabs', car);
+  const slides = $$('.slide', car), n = slides.length, DUR = 9000;
+  let idx = 0, elapsed = 0, hover = false, focusIn = false, inView = false, touched = false;
+  const pad = i => String(i + 1).padStart(2, '0');
+  $('#car-total').textContent = pad(n - 1);
+  slides.forEach((s, i) => { s.id = s.id || 'project-slide-' + (i + 1); s.setAttribute('role', 'tabpanel'); s.setAttribute('aria-roledescription', 'slide'); });
+  const tabs = slides.map((s, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'car-tab'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', s.id);
+    b.innerHTML = `<span class="n">${pad(i)}</span><b>${s.dataset.name}</b><small>${s.dataset.tag}</small>`;
+    b.addEventListener('click', () => go(i, true));
+    tabsEl.append(b); return b;
+  });
+  function fitHeight() { viewport.style.height = slides[idx].offsetHeight + 'px'; }
+  function go(i, user) {
+    idx = (i + n) % n; elapsed = 0;
+    track.style.transform = `translateX(${-idx * 100}%)`;
+    slides.forEach((s, k) => { const on = k === idx; s.classList.toggle('is-active', on); s.inert = !on; s.setAttribute('aria-hidden', String(!on)); });
+    tabs.forEach((t, k) => { const on = k === idx; t.classList.toggle('active', on); t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; t.style.setProperty('--p', 0); });
+    $('#car-index').textContent = pad(idx);
+    $('.car-progress i', car).style.setProperty('--w', (idx + 1) / n);
+    if (user) tabs[idx].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: motionEnabled() ? 'smooth' : 'auto' });
+    fitHeight();
+  }
+  $$('.carousel-controls .car-btn', car).forEach(b => b.addEventListener('click', () => go(idx + +b.dataset.dir, true)));
+  tabsEl.addEventListener('keydown', e => {
+    const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!d) return; e.preventDefault(); go(idx + d, true); tabs[idx].focus();
+  });
+  // swipe on touch screens
+  let sx = 0, sy = 0, tracking = false;
+  viewport.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') return; tracking = true; touched = true; sx = e.clientX; sy = e.clientY; });
+  viewport.addEventListener('pointerup', e => {
+    if (!tracking) return; tracking = false;
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) go(idx + (dx < 0 ? 1 : -1), true);
+  });
+  viewport.addEventListener('pointercancel', () => { tracking = false; });
+  // autoplay: pauses while the visitor hovers, focuses or touches the carousel, and when motion is off
+  car.addEventListener('mouseenter', () => { hover = true; });
+  car.addEventListener('mouseleave', () => { hover = false; });
+  car.addEventListener('focusin', () => { focusIn = true; });
+  car.addEventListener('focusout', () => { focusIn = car.contains(document.activeElement); });
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; }, { threshold: 0.35 }).observe(car);
+  setInterval(() => {
+    if (!motionEnabled() || !inView || hover || focusIn || touched || document.hidden) return;
+    elapsed += 100;
+    tabs[idx].style.setProperty('--p', Math.min(1, elapsed / DUR));
+    if (elapsed >= DUR) go(idx + 1, false);
+  }, 100);
+  if ('ResizeObserver' in window) new ResizeObserver(fitHeight).observe(track);
+  addEventListener('resize', fitHeight);
+  $$('img', car).forEach(img => img.addEventListener('load', fitHeight));
+  go(0, false);
+})();
+
+/* ═══ 8. Demo video rail ═══ */
+(function demoRail() {
+  const rail = $('#demo-rail'); if (!rail) return;
+  const cards = $$('.demo-player', rail), dotsEl = $('.rail-dots');
+  const dots = cards.map(() => { const i = document.createElement('i'); dotsEl.append(i); return i; });
+  const step = () => cards[0].getBoundingClientRect().width + 18;
+  function sync() {
+    const i = Math.round(rail.scrollLeft / step());
+    dots.forEach((d, k) => d.classList.toggle('on', k === Math.min(i, cards.length - 1)));
+    rail.classList.toggle('at-end', rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4);
+  }
+  rail.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true });
+  $$('[data-rail]').forEach(b => b.addEventListener('click', () => rail.scrollBy({ left: step() * +b.dataset.rail, behavior: 'smooth' })));
+  // pause other demos when one starts
+  cards.forEach(c => $('video', c).addEventListener('play', () => cards.forEach(o => { const v = $('video', o); if (o !== c && !v.paused) v.pause(); })));
+  // "Watch the demo" links: scroll down to the rail and slide to the right video
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const target = document.getElementById(a.getAttribute('href').slice(1));
+    if (!target || !rail.contains(target)) return;
+    e.preventDefault();
+    $('#demos').scrollIntoView({ behavior: motionEnabled() ? 'smooth' : 'auto', block: 'start' });
+    rail.scrollTo({ left: target.offsetLeft - cards[0].offsetLeft, behavior: motionEnabled() ? 'smooth' : 'auto' });
+    target.classList.add('flash'); setTimeout(() => target.classList.remove('flash'), 1600);
+  });
+  sync();
+})();
+
 /* ═══ Main loop ═══ */
 let raf = 0, last = 0;
 function frame(now) {
@@ -508,7 +631,7 @@ function syncMotion() {
   drawStaticFrames();
   if (motionEnabled() && !document.hidden) raf = requestAnimationFrame(frame);
 }
-function initAll() { initBackground(); initNN(); initGraph(); initCluster(); drawStaticFrames(); }
+function initAll() { initBackground(); initNN(); initGraph(); initCluster(); drawMalwareImage(); drawStaticFrames(); }
 
 let resizeTimer;
 addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(initAll, 120); });
